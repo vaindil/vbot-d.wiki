@@ -20,4 +20,4 @@ Grant table permissions:
 
 Set default table permissions:
 
-    alter default privileges for user USERNAME in schema public grant all privileges on tables to USERNAME;
+    alter default privileges in schema public grant all privileges on tables to USERNAME;
